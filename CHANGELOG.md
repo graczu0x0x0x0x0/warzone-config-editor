@@ -6,6 +6,20 @@ miejscu: `src/wzce/__init__.py`.
 
 ## [Nieopublikowane]
 
+### Zmieniono
+
+- **Opisy i zalecenia po ponownym researchu MW4 / Warzone** (stan plików gry z 2026-11-26 —
+  nowych ustawień nie ma):
+  - *Miks dźwięku*: w MW4 nazwy miksów kończą się na `_rex` (np. `headphones_rex`), nazwy
+    `_cer` dotyczą Black Ops 7;
+  - *Jakość cieniowania* (`ShadingQuality`): preset Competitive ustawia teraz `Low`;
+  - *VRS*: presety Competitive i Zbalansowany zostawiają je włączone (domyślne w MW4); opis
+    wyjaśnia, że gra blokuje tę opcję przy aktywnym DLSS;
+  - *Docelowe użycie VRAM*: osobne zakresy dla multiplayera (70–80%) i Warzone/DMZ (60–70%);
+  - *Limit strumieniowania tekstur*: to limit **dzienny**;
+  - dopiski przy *Jakości shaderów*, *Maks. FPS w meczu*, *NVIDIA Reflex*, *Wątkach renderera*,
+    prędkościach obrotu pada oraz nazwy opcji z menu MW4 przy kilku ustawieniach.
+
 ## [1.4.1] — 2026-11-10
 
 ### Zmieniono

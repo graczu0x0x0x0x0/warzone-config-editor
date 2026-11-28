@@ -5,14 +5,14 @@
       "subgroup": "mix",
       "label": {"en": "Audio mix", "pl": "Miks dźwięku"},
       "desc": {
-        "en": "Audio mix preset (internal name), e.g. 'theatrical_cer', 'headphones_cer' or 'headphones_bass_cut_cer'. Headphone mixes make footsteps and direction clearer; the bass-cut variant is popular in competitive play. Pick it in game if unsure - the exact names are not listed in the file.",
-        "pl": "Preset miksu dźwięku (nazwa wewnętrzna), np. „theatrical_cer”, „headphones_cer” lub „headphones_bass_cut_cer”. Miksy słuchawkowe wyraźniej oddają kroki i kierunek; wariant z obciętym basem jest popularny w grze rankingowej. W razie wątpliwości wybierz w grze — plik nie podaje listy nazw."
+        "en": "Audio mix preset (internal name). The suffix depends on the title: Black Ops 7 (cod25) uses names like 'theatrical_cer', 'headphones_cer' or 'headphones_bass_cut_cer', Modern Warfare 4 / Warzone (cod26) uses '_rex', e.g. 'headphones_rex'. Headphone mixes make footsteps and direction clearer; the bass-cut variant is popular in competitive play. Pick it in game if unsure - the exact names are not listed in the file and a name from one title is not guaranteed to work in the other.",
+        "pl": "Preset miksu dźwięku (nazwa wewnętrzna). Przyrostek zależy od gry: Black Ops 7 (cod25) używa nazw typu „theatrical_cer”, „headphones_cer” lub „headphones_bass_cut_cer”, a Modern Warfare 4 / Warzone (cod26) przyrostka „_rex”, np. „headphones_rex”. Miksy słuchawkowe wyraźniej oddają kroki i kierunek; wariant z obciętym basem jest popularny w grze rankingowej. W razie wątpliwości wybierz w grze — plik nie podaje listy nazw, a nazwa z jednej gry nie musi działać w drugiej."
       },
       "widget": "text",
       "impact": {"visibility": 2},
       "tip": {
-        "en": "Community favourite on headphones: headphones_bass_cut_cer.",
-        "pl": "Ulubiony wybór społeczności na słuchawkach: headphones_bass_cut_cer."
+        "en": "Community favourite on headphones in Black Ops 7: headphones_bass_cut_cer. In MW4 pick the headphone mix in game - so far only 'headphones_rex' has been seen in a file.",
+        "pl": "Ulubiony wybór społeczności na słuchawkach w Black Ops 7: headphones_bass_cut_cer. W MW4 wybierz miks słuchawkowy w grze — jak dotąd w pliku widziano tylko „headphones_rex”."
       }
     },
     "MonoSound@0": {

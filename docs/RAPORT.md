@@ -254,6 +254,40 @@ Ciemny motyw w stylu „gamingowym”, jedno okno:
 
 ---
 
+## 9. Aktualizacja researchu — MW4 / Warzone (2026-11-28)
+
+**Pliki gry.** Porównanie aktualnych plików `cod26` (zapis z 2026-11-26, sterownik 621.14) ze
+snapshotem z 2026-11-08: żadnych nowych ani usuniętych ustawień, bez zmian zakresów i komentarzy
+(163 + 71 + 3 ustawienia, wszystkie opisane w bazie wiedzy). Nowa opcja z Sezonu 1 Warzone,
+*Operator Toggle*, nie ma klucza w plikach tekstowych. Kluczy nie mają też m.in. Film Grain,
+Allocated Texture Cache Size, In-Game Video Quality, Enhanced FOV, Inverted Flashbang.
+
+**Co zmieniono w bazie wiedzy na podstawie poradników do MW4:**
+
+| Ustawienie | Zmiana |
+|---|---|
+| `AudioMixPreset` | nazwy miksów w MW4 kończą się na `_rex` (w pliku: `headphones_rex`), nazwy `_cer` to BO7 |
+| `ShadingQuality` | zalecenie competitive `Low`; osobna opcja od `ShaderQuality` |
+| `ShaderQuality` | zostaje `Medium`; dopisek, że problem ciemnych plam przy `Low` zgłaszano w BO6/BO7, a w MW4 jest niepotwierdzony |
+| `VideoMemoryScaleMP` | 70–80% w multiplayerze, 60–70% w Warzone/DMZ, 50–60% przy przycięciach |
+| `VRS` | zalecenie competitive i balanced `true` (domyślne w MW4); opcja zablokowana przy aktywnym DLSS |
+| `HTTPStreamLimitMBytes`, `HTTPStreamUsageLimit` | to dzienny limit pobierania dla On-Demand Texture Streaming |
+| `MaxFpsInGame` | powyżej 300 FPS tylko przy wyłączonym własnym limicie |
+| `NvidiaReflex` | Reflex zastępuje „Ultra Low Latency” ze sterownika |
+| `RendererWorkerCount` | świeża instalacja potrafi wpisać 16; gra może resetować wartość |
+| `PitchSpeed`, `YawSpeed` | nie wpływają na mysz (mit) |
+| nazwy z menu MW4 | dopisane przy `AATechniquePreferredMP`, `AmbientLightingQuality`, `PersistentDamageLayer`, `WaterCausticsMode`, `WaterWaveWetness` |
+
+**Otwarte:** według Metka CAS (`AMDFidelityFX = CAS`) nie da się już wybrać w menu MW4, a wpis w
+pliku nie jest stosowany — do sprawdzenia w grze (PLAN.md). Dla `STLodSkip`,
+`CorpsesCullingThreshold` i `ReflectionProbeRelighting` poradniki podają tylko wartości „pod FPS”
+(0 / 0,5 / 1) bez wyjaśnienia działania, więc opisy pozostają „nieudokumentowane”.
+
+**Zastrzeżenie:** poradniki pochodzą głównie z 17–21.10.2026 (beta / wczesny dostęp), sprzed
+integracji Warzone (Sezon 1, 5.11). Źródła z tej aktualizacji są na końcu listy poniżej.
+
+---
+
 ## Źródła
 
 - [JordanTBH.TV — Black Ops 7 Configuration File Instructions](https://jordantbh.tv/title/blackops7/settings/configuration/)
@@ -271,3 +305,8 @@ Ciemny motyw w stylu „gamingowym”, jedno okno:
 - [Overgear — Black Ops 7 best settings](https://overgear.com/guides/call-of-duty/black-ops-7-best-settings/)
 - [Dexerto FR — ukryte ustawienie w pliku BO6](https://www.dexerto.fr/call-of-duty/parametre-cache-warzone-black-ops-6-ameliore-visibilite-pc-1595902/)
 - [Twisted Voxel — How to boost FPS in BO7](https://twistedvoxel.com/how-to-boost-fps-in-call-of-duty-black-ops-7-pc/)
+- [Metka — MW4 settings for PC (klucze pliku cod26)](https://metka.gg/en/settings/)
+- [AllThings.How — MW4 PC graphics settings, every option explained](https://allthings.how/best-modern-warfare-4-pc-graphics-settings-every-option-explained/)
+- [Dexerto — Best Modern Warfare 4 PC settings](https://www.dexerto.com/wikis/modern-warfare-4/best-pc-settings/)
+- [Hone — Modern Warfare 4 best PC settings](https://hone.gg/blog/modern-warfare-4-best-pc-settings)
+- [Call of Duty — Warzone Season 1 patch notes](https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes)

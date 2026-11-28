@@ -218,6 +218,10 @@ Research, stan PC autora i propozycja: [`RAPORT_WINDOWS.md`](RAPORT_WINDOWS.md).
       ustawienia bez `// one of ...` (`AMDFidelityFX@0`, `DLSSModeMP@0`) przejmują listę
       wartości z drugiego wariantu klucza; nazwy tytułów „Modern Warfare 4 / Warzone” i „Black Ops 7”
 - [ ] Czy gra akceptuje DLAA w `DLSSModeMP@0` w cod26 (plik dopuszcza tylko DLSS) — test w grze
+- [x] Ponowny research MW4 / Warzone (2026-11-28): pliki `cod26` bez nowych ustawień od 8.11;
+      poprawione opisy i zalecenia w bazie wiedzy (RAPORT.md §9)
+- [ ] Czy MW4 stosuje `AMDFidelityFX@0 = CAS` z pliku (w menu opcji już nie ma) — test w grze;
+      od wyniku zależy opis i zalecenie siły CAS
 
 ## Otwarte pytania / ryzyka
 - ~~Czy gra czyta slot z `.m`, czy zawsze oba?~~ — nieistotne: zapisujemy oba sloty identycznie,

@@ -31,8 +31,8 @@
       "subgroup": "gamepad",
       "label": {"en": "Max yaw (horizontal) speed", "pl": "Maks. prędkość obrotu w poziomie"},
       "desc": {
-        "en": "Maximum horizontal turn speed for gamepad (and keyboard look), in degrees per second. Regular sensitivity settings are in the account profile, not here.",
-        "pl": "Maksymalna prędkość obrotu w poziomie dla pada (i rozglądania klawiaturą), w stopniach na sekundę. Zwykła czułość jest w profilu konta, nie tutaj."
+        "en": "Maximum horizontal turn speed for gamepad (and keyboard look), in degrees per second. Regular sensitivity settings are in the account profile, not here. It does not affect mouse aiming - the popular claim that changing it fixes mouse input is a myth.",
+        "pl": "Maksymalna prędkość obrotu w poziomie dla pada (i rozglądania klawiaturą), w stopniach na sekundę. Zwykła czułość jest w profilu konta, nie tutaj. Nie wpływa na celowanie myszą — popularna rada, że zmiana tej wartości poprawia działanie myszy, to mit."
       },
       "unit": "°/s",
       "flags": ["advanced"]
@@ -41,8 +41,8 @@
       "subgroup": "gamepad",
       "label": {"en": "Max pitch (vertical) speed", "pl": "Maks. prędkość obrotu w pionie"},
       "desc": {
-        "en": "Maximum vertical look speed for gamepad, in degrees per second.",
-        "pl": "Maksymalna prędkość rozglądania się w pionie dla pada, w stopniach na sekundę."
+        "en": "Maximum vertical look speed for gamepad, in degrees per second. It does not affect mouse aiming.",
+        "pl": "Maksymalna prędkość rozglądania się w pionie dla pada, w stopniach na sekundę. Nie wpływa na celowanie myszą."
       },
       "unit": "°/s",
       "flags": ["advanced"]

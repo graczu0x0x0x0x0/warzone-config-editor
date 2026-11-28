@@ -5,8 +5,8 @@
       "subgroup": "antialiasing",
       "label": {"en": "Anti-aliasing / upscaling technique", "pl": "Technika wygładzania / upscalingu"},
       "desc": {
-        "en": "Main anti-aliasing technique, which also decides the upscaler. SMAA = classic AA at native resolution (sharp, cheap, a bit of shimmer). DLSS = NVIDIA RTX only, best image per FPS. XeSS = Intel, runs on most modern GPUs. FSR AA = AMD, runs on any GPU.",
-        "pl": "Główna technika wygładzania krawędzi, która wybiera też upscaler. SMAA = klasyczne wygładzanie w rozdzielczości natywnej (ostre, tanie, lekkie migotanie). DLSS = tylko NVIDIA RTX, najlepszy obraz w stosunku do FPS. XeSS = Intel, działa na większości nowych kart. FSR AA = AMD, działa na każdej karcie."
+        "en": "Main anti-aliasing technique, which also decides the upscaler. SMAA = classic AA at native resolution (sharp, cheap, a bit of shimmer). DLSS = NVIDIA RTX only, best image per FPS. XeSS = Intel, runs on most modern GPUs. FSR AA = AMD, runs on any GPU. 'Resolution Scaling Technique' in the MW4 menu, where SMAA is listed as 'Filmic SMAA T2X'.",
+        "pl": "Główna technika wygładzania krawędzi, która wybiera też upscaler. SMAA = klasyczne wygładzanie w rozdzielczości natywnej (ostre, tanie, lekkie migotanie). DLSS = tylko NVIDIA RTX, najlepszy obraz w stosunku do FPS. XeSS = Intel, działa na większości nowych kart. FSR AA = AMD, działa na każdej karcie. W menu MW4: „Resolution Scaling Technique”, gdzie SMAA nazywa się „Filmic SMAA T2X”."
       },
       "impact": {"fps": 3, "visibility": 2},
       "tip": {

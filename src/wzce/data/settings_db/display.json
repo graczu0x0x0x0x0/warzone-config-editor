@@ -113,8 +113,8 @@
       "subgroup": "sync_latency",
       "label": {"en": "NVIDIA Reflex Low Latency", "pl": "NVIDIA Reflex (niskie opóźnienie)"},
       "desc": {
-        "en": "Keeps the CPU from queuing frames ahead of the GPU, cutting system latency. 'Enabled + boost' additionally keeps GPU clocks high even when the GPU is not fully loaded - helps most when you are CPU-bound (high FPS at 1080p/1440p), costs some power.",
-        "pl": "Nie pozwala procesorowi kolejkować klatek przed kartą graficzną, co obniża opóźnienie całego systemu. „Enabled + boost” dodatkowo utrzymuje wysokie taktowanie GPU nawet przy niepełnym obciążeniu — pomaga głównie, gdy ogranicza Cię procesor (wysokie FPS w 1080p/1440p), kosztem większego poboru prądu."
+        "en": "Keeps the CPU from queuing frames ahead of the GPU, cutting system latency. 'Enabled + boost' additionally keeps GPU clocks high even when the GPU is not fully loaded - helps most when you are CPU-bound (high FPS at 1080p/1440p), costs some power. With Reflex on, the driver's 'Ultra Low Latency' mode is overridden, so there is no point in setting both.",
+        "pl": "Nie pozwala procesorowi kolejkować klatek przed kartą graficzną, co obniża opóźnienie całego systemu. „Enabled + boost” dodatkowo utrzymuje wysokie taktowanie GPU nawet przy niepełnym obciążeniu — pomaga głównie, gdy ogranicza Cię procesor (wysokie FPS w 1080p/1440p), kosztem większego poboru prądu. Włączony Reflex zastępuje tryb „Ultra Low Latency” ze sterownika, więc nie ma sensu ustawiać obu."
       },
       "options": {"Disabled": {"pl": "Wyłączony"}, "Enabled": {"pl": "Włączony"}, "Enabled + boost": {"pl": "Włączony + boost"}},
       "impact": {"latency": 3},

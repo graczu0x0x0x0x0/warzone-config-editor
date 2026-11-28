@@ -146,8 +146,8 @@
       "subgroup": "lighting",
       "label": {"en": "Shader quality", "pl": "Jakość shaderów"},
       "desc": {
-        "en": "Complexity of material and lighting shaders. 'Default' is full quality. 'Low' gives FPS but is reported to break lighting on some maps, creating dark spots where enemies are hard to see - Medium is the usual competitive minimum.",
-        "pl": "Złożoność shaderów materiałów i oświetlenia. „Default” to pełna jakość. „Low” daje FPS, ale według graczy psuje oświetlenie na części map, tworząc ciemne plamy, w których trudno dostrzec wrogów — Medium to zwykle minimum w grze rankingowej."
+        "en": "Complexity of material and lighting shaders. 'Default' is full quality. 'Low' gives FPS but is reported to break lighting on some maps, creating dark spots where enemies are hard to see - Medium is the usual competitive minimum. That report comes from Black Ops 6/7; MW4 guides commonly use Low and do not mention the problem, but it is not confirmed either way - check your maps before staying on Low.",
+        "pl": "Złożoność shaderów materiałów i oświetlenia. „Default” to pełna jakość. „Low” daje FPS, ale według graczy psuje oświetlenie na części map, tworząc ciemne plamy, w których trudno dostrzec wrogów — Medium to zwykle minimum w grze rankingowej. To zgłoszenie pochodzi z Black Ops 6/7; poradniki do MW4 zwykle dają Low i nie wspominają o problemie, ale nie jest to potwierdzone w żadną stronę — sprawdź swoje mapy, zanim zostaniesz przy Low."
       },
       "options": {"Default": {"pl": "Domyślna (pełna)"}, "Medium": {"pl": "Średnia"}, "Low": {"pl": "Niska"}},
       "impact": {"fps": 2, "visibility": 2},
@@ -157,19 +157,19 @@
       "subgroup": "lighting",
       "label": {"en": "Shading quality", "pl": "Jakość cieniowania"},
       "desc": {
-        "en": "Overall shading quality level (cod26 files). Low simplifies lighting calculations for more FPS.",
-        "pl": "Ogólny poziom jakości cieniowania (pliki cod26). Low upraszcza obliczenia oświetlenia na rzecz FPS."
+        "en": "Shading quality of surfaces (cod26 files; 'Shading Quality' in the MW4 menu). A separate option from Shader quality - change them independently. Low simplifies surface shading for more FPS and is what MW4 performance guides use.",
+        "pl": "Jakość cieniowania powierzchni (pliki cod26; w menu MW4 „Shading Quality”). To osobna opcja od jakości shaderów — zmieniaj je niezależnie. Low upraszcza cieniowanie powierzchni na rzecz FPS i tak ustawiają ją poradniki wydajnościowe do MW4."
       },
       "options": {"Low": {"pl": "Niska"}, "High": {"pl": "Wysoka"}},
       "impact": {"fps": 2},
-      "recommend": {"balanced": "High", "quality": "High", "low_end": "Low"}
+      "recommend": {"competitive": "Low", "balanced": "High", "quality": "High", "low_end": "Low"}
     },
     "AmbientLightingQuality@0": {
       "subgroup": "lighting",
       "label": {"en": "Ambient lighting", "pl": "Oświetlenie otoczenia"},
       "desc": {
-        "en": "Quality of indirect / ambient lighting and occlusion (the soft darkening in corners and under objects). Significant GPU cost; turning it down is a common FPS tweak and can make dark corners a bit brighter.",
-        "pl": "Jakość oświetlenia pośredniego i przesłaniania otoczenia (miękkie przyciemnienie w rogach i pod obiektami). Duży koszt GPU; obniżenie to popularny sposób na FPS i może lekko rozjaśnić ciemne zakamarki."
+        "en": "Quality of indirect / ambient lighting and occlusion (the soft darkening in corners and under objects). Significant GPU cost; turning it down is a common FPS tweak and can make dark corners a bit brighter. 'Occlusion and Screen Space Lighting' in the MW4 menu.",
+        "pl": "Jakość oświetlenia pośredniego i przesłaniania otoczenia (miękkie przyciemnienie w rogach i pod obiektami). Duży koszt GPU; obniżenie to popularny sposób na FPS i może lekko rozjaśnić ciemne zakamarki. W menu MW4: „Occlusion and Screen Space Lighting”."
       },
       "options": {"Off": {"pl": "Wyłączone"}, "Low": {"pl": "Niskie"}, "Medium": {"pl": "Średnie"}, "High": {"pl": "Wysokie"}, "Ultra": {"pl": "Ultra"}},
       "impact": {"fps": 2, "visibility": 1},
@@ -246,11 +246,11 @@
       "subgroup": "lighting",
       "label": {"en": "Variable rate shading", "pl": "Cieniowanie o zmiennej szybkości (VRS)"},
       "desc": {
-        "en": "Shades low-detail or fast-moving parts of the image at a reduced rate. Gives a few percent FPS at the cost of slightly blurrier areas, which can include distant enemies.",
-        "pl": "Cieniuje mało szczegółowe lub szybko poruszające się części obrazu z mniejszą dokładnością. Daje kilka procent FPS kosztem lekko rozmytych obszarów — mogą to być także odlegli wrogowie."
+        "en": "Shades low-detail or fast-moving parts of the image at a reduced rate. Gives a few percent FPS at the cost of slightly blurrier areas, which can include distant enemies. On by default in MW4 and kept on by MW4 performance guides; the game locks the option while DLSS is active.",
+        "pl": "Cieniuje mało szczegółowe lub szybko poruszające się części obrazu z mniejszą dokładnością. Daje kilka procent FPS kosztem lekko rozmytych obszarów — mogą to być także odlegli wrogowie. W MW4 domyślnie włączone i tak zostawiają je poradniki wydajnościowe; gra blokuje tę opcję, gdy działa DLSS."
       },
       "impact": {"fps": 1, "visibility": 1},
-      "recommend": {"competitive": false, "balanced": false, "quality": false, "low_end": true}
+      "recommend": {"competitive": true, "balanced": true, "quality": false, "low_end": true}
     },
     "DxrMode@0": {
       "subgroup": "raytracing",
@@ -313,8 +313,8 @@
       "subgroup": "effects",
       "label": {"en": "Water caustics", "pl": "Kaustyka wody"},
       "desc": {
-        "en": "Light patterns projected by water onto surfaces below and near it. Pure eye candy.",
-        "pl": "Wzory światła rzucane przez wodę na powierzchnie pod nią i obok niej. Czysto kosmetyczny efekt."
+        "en": "Light patterns projected by water onto surfaces below and near it. Pure eye candy. Part of 'Water Quality' in the game menu.",
+        "pl": "Wzory światła rzucane przez wodę na powierzchnie pod nią i obok niej. Czysto kosmetyczny efekt. W menu gry to część opcji „Water Quality”."
       },
       "options": {"Off": {"pl": "Wyłączona"}, "Low Quality": {"pl": "Niska"}, "High Quality": {"pl": "Wysoka"}},
       "impact": {"fps": 1},
@@ -324,8 +324,8 @@
       "subgroup": "effects",
       "label": {"en": "Wave wetness", "pl": "Zamoczenie od fal"},
       "desc": {
-        "en": "Leaves persistent wet patches on static geometry hit by water waves. Cosmetic.",
-        "pl": "Zostawia trwałe mokre plamy na statycznej geometrii, do której docierają fale. Efekt kosmetyczny."
+        "en": "Leaves persistent wet patches on static geometry hit by water waves. Cosmetic. Part of 'Water Quality' in the game menu.",
+        "pl": "Zostawia trwałe mokre plamy na statycznej geometrii, do której docierają fale. Efekt kosmetyczny. W menu gry to część opcji „Water Quality”."
       },
       "impact": {"fps": 1},
       "recommend": {"competitive": false, "balanced": false, "quality": true, "low_end": false}
@@ -345,8 +345,8 @@
       "subgroup": "effects",
       "label": {"en": "Persistent damage", "pl": "Trwałe uszkodzenia"},
       "desc": {
-        "en": "Keeps damage marks (scorches, bullet damage) on surfaces for longer. Cosmetic, small GPU/VRAM cost.",
-        "pl": "Dłużej utrzymuje ślady zniszczeń (osmalenia, uszkodzenia od kul) na powierzchniach. Kosmetyka, niewielki koszt GPU/VRAM."
+        "en": "Keeps damage marks (scorches, bullet damage) on surfaces for longer. Cosmetic, small GPU/VRAM cost. 'Persistent Effects' in the MW4 menu; a change takes effect after restarting the game.",
+        "pl": "Dłużej utrzymuje ślady zniszczeń (osmalenia, uszkodzenia od kul) na powierzchniach. Kosmetyka, niewielki koszt GPU/VRAM. W menu MW4: „Persistent Effects”; zmiana działa po ponownym uruchomieniu gry."
       },
       "impact": {"fps": 1},
       "recommend": {"competitive": false, "balanced": false, "quality": true, "low_end": false}

@@ -16,8 +16,8 @@
       "subgroup": "fps_limits",
       "label": {"en": "Max FPS in match", "pl": "Maks. FPS w meczu"},
       "desc": {
-        "en": "Frame rate limit during a match (only when the custom limit is on). Pick a value your PC can hold most of the time - e.g. your refresh rate minus 3 on a G-Sync/FreeSync monitor, or a bit above the refresh rate on a fixed-refresh monitor.",
-        "pl": "Limit klatek w trakcie meczu (tylko przy włączonym własnym limicie). Wybierz wartość, którą komputer utrzymuje przez większość czasu — np. odświeżanie monitora minus 3 przy G-Sync/FreeSync albo trochę powyżej odświeżania przy zwykłym monitorze."
+        "en": "Frame rate limit during a match (only when the custom limit is on). Pick a value your PC can hold most of the time - e.g. your refresh rate minus 3 on a G-Sync/FreeSync monitor, or a bit above the refresh rate on a fixed-refresh monitor. The file accepts 30-300; to run above 300 FPS turn the custom limit off.",
+        "pl": "Limit klatek w trakcie meczu (tylko przy włączonym własnym limicie). Wybierz wartość, którą komputer utrzymuje przez większość czasu — np. odświeżanie monitora minus 3 przy G-Sync/FreeSync albo trochę powyżej odświeżania przy zwykłym monitorze. Plik przyjmuje 30–300; żeby grać powyżej 300 FPS, wyłącz własny limit."
       },
       "unit": "fps",
       "impact": {"fps": 2, "latency": 1},
@@ -99,8 +99,8 @@
       "subgroup": "cpu_memory",
       "label": {"en": "Renderer worker threads", "pl": "Wątki renderera"},
       "desc": {
-        "en": "Number of CPU threads that process the render job queue. -1 lets the game decide. The most popular tweak is to set it to the number of physical cores (on Intel 12th-14th gen: performance cores only), which can reduce stutter and improve 1% lows. Too low leaves cores idle, too high causes contention and stutter. Results vary - test in a real match.",
-        "pl": "Liczba wątków procesora obsługujących kolejkę zadań renderowania. -1 = decyduje gra. Najpopularniejszy tweak to ustawienie liczby rdzeni fizycznych (w Intel 12–14 gen. tylko rdzeni wydajnych P), co może zmniejszyć przycięcia i poprawić 1% low. Za mało — rdzenie się nudzą, za dużo — wątki walczą o zasoby i pojawiają się przycięcia. Efekty bywają różne — testuj w prawdziwym meczu."
+        "en": "Number of CPU threads that process the render job queue. -1 lets the game decide. The most popular tweak is to set it to the number of physical cores (on Intel 12th-14th gen: performance cores only), which can reduce stutter and improve 1% lows. Too low leaves cores idle, too high causes contention and stutter. Results vary - test in a real match. A fresh MW4 install has been reported to write 16, which is too many for most CPUs, and the game may reset a changed value after an update - check it again then.",
+        "pl": "Liczba wątków procesora obsługujących kolejkę zadań renderowania. -1 = decyduje gra. Najpopularniejszy tweak to ustawienie liczby rdzeni fizycznych (w Intel 12–14 gen. tylko rdzeni wydajnych P), co może zmniejszyć przycięcia i poprawić 1% low. Za mało — rdzenie się nudzą, za dużo — wątki walczą o zasoby i pojawiają się przycięcia. Efekty bywają różne — testuj w prawdziwym meczu. Według zgłoszeń świeża instalacja MW4 potrafi wpisać 16, czyli za dużo dla większości procesorów, a gra może po aktualizacji zresetować zmienioną wartość — sprawdź ją wtedy ponownie."
       },
       "impact": {"fps": 2, "latency": 1},
       "rule": "physical_cores",
@@ -114,8 +114,8 @@
       "subgroup": "cpu_memory",
       "label": {"en": "VRAM usage target", "pl": "Docelowe użycie VRAM"},
       "desc": {
-        "en": "Fraction of your graphics card's memory the game may use in multiplayer (Warzone included); in-game called 'VRAM Scale Target'. Too high competes with Windows, Discord and the browser for VRAM and causes stutter; too low makes textures stream in late. Guides suggest 60-80% (lower on 8 GB cards).",
-        "pl": "Część pamięci karty graficznej, z której gra może korzystać w multiplayerze (także Warzone); w grze nazywa się „VRAM Scale Target”. Za wysoko — gra walczy o VRAM z Windows, Discordem i przeglądarką, co powoduje przycięcia; za nisko — tekstury doczytują się z opóźnieniem. Poradniki zalecają 60–80% (mniej przy kartach 8 GB)."
+        "en": "Fraction of your graphics card's memory the game may use in multiplayer (Warzone included); in-game called 'VRAM Scale Target'. Too high competes with Windows, Discord and the browser for VRAM and causes stutter; too low makes textures stream in late. MW4 guides suggest 70-80% for multiplayer and 60-70% for Warzone/DMZ; go down to 50-60% if you get stutter or on 8 GB cards.",
+        "pl": "Część pamięci karty graficznej, z której gra może korzystać w multiplayerze (także Warzone); w grze nazywa się „VRAM Scale Target”. Za wysoko — gra walczy o VRAM z Windows, Discordem i przeglądarką, co powoduje przycięcia; za nisko — tekstury doczytują się z opóźnieniem. Poradniki do MW4 zalecają 70–80% w multiplayerze i 60–70% w Warzone/DMZ; przy przycięciach lub karcie 8 GB zejdź do 50–60%."
       },
       "widget": "percent",
       "impact": {"fps": 1, "vram": 3},
