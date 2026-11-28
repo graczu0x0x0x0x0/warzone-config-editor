@@ -1,6 +1,6 @@
 # Plan realizacji — Warzone Config Editor
 
-> Status: stos zaakceptowany; **etapy 0–9 i 10a–10d ukończone, wersja 1.5.0** (2026-11-28). Odhaczaj `[x]` w miarę postępu.
+> Status: stos zaakceptowany; **etapy 0–9 i 10a–10d ukończone, wersja 1.5.1** (2026-11-28). Odhaczaj `[x]` w miarę postępu.
 > Stos: Python 3.12 + PySide6-Essentials, pytest, ruff, uv, PyInstaller.
 > Szczegóły i uzasadnienie: [`RAPORT.md`](RAPORT.md). Format pliku: [`FILE_FORMAT.md`](FILE_FORMAT.md).
 

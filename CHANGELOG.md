@@ -6,6 +6,8 @@ miejscu: `src/wzce/__init__.py`.
 
 ## [Nieopublikowane]
 
+## [1.5.1] — 2026-11-28
+
 ### Zmieniono
 
 - **Opis CAS** (*AMD FidelityFX* i *Siła wyostrzania CAS*): CAS działa na każdej karcie, także
