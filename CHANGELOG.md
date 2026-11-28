@@ -6,6 +6,8 @@ miejscu: `src/wzce/__init__.py`.
 
 ## [Nieopublikowane]
 
+## [1.5.0] — 2026-11-28
+
 ### Dodano
 
 - **Preset „Maks. widoczność”** — piąty wbudowany preset (zalecenia przy ustawieniach, Szablony,
