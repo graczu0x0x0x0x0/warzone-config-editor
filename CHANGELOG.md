@@ -6,6 +6,14 @@ miejscu: `src/wzce/__init__.py`.
 
 ## [Nieopublikowane]
 
+### Zmieniono
+
+- **Opis CAS** (*AMD FidelityFX* i *Siła wyostrzania CAS*): CAS działa na każdej karcie, także
+  NVIDIA i Intel; to filtr wyostrzający na własnym wygładzaniu gry, a nie upscaler ani
+  odpowiednik DLSS. Jest alternatywą dla DLSS / FSR / XeSS, nie dodatkiem — przy aktywnym DLSS
+  siła CAS najpewniej nic nie zmienia i ostrość ustawia się suwakiem DLSS. Dodana wskazówka,
+  którą technikę zwykle wybiera się dla danej generacji kart.
+
 ## [1.5.0] — 2026-11-28
 
 ### Dodano

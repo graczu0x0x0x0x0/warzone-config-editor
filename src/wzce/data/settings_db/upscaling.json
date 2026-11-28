@@ -201,11 +201,15 @@
       "subgroup": "amd",
       "label": {"en": "AMD FidelityFX", "pl": "AMD FidelityFX"},
       "desc": {
-        "en": "AMD post-processing / upscaling selection. CAS = Contrast Adaptive Sharpening only (sharper image at native resolution, almost free). FSR 1 = simple spatial upscaler (blurry). FSR 3 = modern temporal upscaler. Works on any GPU. Avoid stacking CAS on top of strong DLSS sharpening.",
-        "pl": "Wybór obróbki / upscalingu AMD. CAS = samo wyostrzanie adaptacyjne (ostrzejszy obraz w rozdzielczości natywnej, prawie bez kosztu). FSR 1 = prosty upscaler przestrzenny (rozmyty). FSR 3 = nowoczesny upscaler czasowy. Działa na każdej karcie. Nie łącz CAS z mocnym wyostrzaniem DLSS."
+        "en": "AMD post-processing / upscaling selection. Despite the name it works on any GPU, NVIDIA and Intel included. CAS = Contrast Adaptive Sharpening: only a sharpening filter over the game's own anti-aliasing (SMAA) at native resolution, almost free - not an upscaler and not AMD's counterpart of DLSS (that is FSR). FSR 1 = simple spatial upscaler (blurry). FSR 3 = modern temporal upscaler. CAS is an alternative to DLSS / FSR / XeSS, not an add-on: with one of those active it most likely does nothing and sharpness is set by that technique's own slider. In MW4 CAS is reported to be gone from the menu and it is not verified that the game still applies the value from the file.",
+        "pl": "Wybór obróbki / upscalingu AMD. Mimo nazwy działa na każdej karcie, także NVIDIA i Intel. CAS = Contrast Adaptive Sharpening: wyłącznie filtr wyostrzający nakładany na własne wygładzanie gry (SMAA) w rozdzielczości natywnej, prawie bez kosztu — to nie upscaler ani odpowiednik DLSS od AMD (tym jest FSR). FSR 1 = prosty upscaler przestrzenny (rozmyty). FSR 3 = nowoczesny upscaler czasowy. CAS to alternatywa dla DLSS / FSR / XeSS, a nie dodatek: gdy działa któraś z tych technik, CAS najpewniej nic nie robi, a ostrość ustawia suwak tej techniki. W MW4 CAS według zgłoszeń zniknął z menu i nie jest potwierdzone, że gra nadal stosuje wartość z pliku."
       },
       "impact": {"fps": 2, "visibility": 1},
-      "related": ["AMDContrastAdaptiveSharpeningStrength@0", "AMDFidelityFX@1"]
+      "tip": {
+        "en": "Community rule of thumb (from Black Ops 7): RTX 20/30 and Radeon RX 7000 or older - CAS (cheapest, lowest latency); RTX 40/50 - DLSS with the Transformer model for a sharper image; Radeon RX 9000 - FSR 4.",
+        "pl": "Reguła społeczności (z Black Ops 7): RTX 20/30 oraz Radeon RX 7000 i starsze — CAS (najtańszy, najniższe opóźnienie); RTX 40/50 — DLSS z modelem Transformer dla ostrzejszego obrazu; Radeon RX 9000 — FSR 4."
+      },
+      "related": ["AMDContrastAdaptiveSharpeningStrength@0", "AMDFidelityFX@1", "AATechniquePreferredMP@0", "DLSSSharpnessMP@0"]
     },
     "AMDFidelityFX@1": {
       "subgroup": "amd",
@@ -221,13 +225,13 @@
       "subgroup": "amd",
       "label": {"en": "CAS sharpening strength", "pl": "Siła wyostrzania CAS"},
       "desc": {
-        "en": "Strength of FidelityFX CAS sharpening (when CAS is selected). Popular competitive range: 75-90% - makes distant targets crisper, too high adds grain.",
-        "pl": "Siła wyostrzania FidelityFX CAS (gdy wybrano CAS). Popularny zakres w grze rankingowej: 75–90% — odległe cele są wyraźniejsze, za dużo dodaje ziarna."
+        "en": "Strength of FidelityFX CAS sharpening. It only matters when CAS is the selected technique (AMD FidelityFX = CAS); with DLSS, FSR or XeSS active this value is most likely ignored - use that technique's own sharpness (e.g. DLSS sharpness). CAS works on any GPU, not just AMD. Popular competitive range: 75-90% - makes distant targets crisper, too high adds grain.",
+        "pl": "Siła wyostrzania FidelityFX CAS. Ma znaczenie tylko wtedy, gdy CAS jest wybraną techniką (AMD FidelityFX = CAS); przy aktywnym DLSS, FSR lub XeSS ta wartość jest najpewniej ignorowana — użyj ostrości tej techniki (np. ostrość DLSS). CAS działa na każdej karcie, nie tylko AMD. Popularny zakres w grze rankingowej: 75–90% — odległe cele są wyraźniejsze, za dużo dodaje ziarna."
       },
       "widget": "percent",
       "impact": {"visibility": 1},
       "recommend": {"competitive": 0.85, "balanced": 0.75, "quality": 0.5},
-      "related": ["AMDFidelityFX@0"]
+      "related": ["AMDFidelityFX@0", "DLSSSharpnessMP@0"]
     },
     "AMDSuperResolutionQuality@0": {
       "subgroup": "amd",
