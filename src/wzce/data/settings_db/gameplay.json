@@ -5,10 +5,11 @@
       "subgroup": "gore",
       "label": {"en": "Show blood", "pl": "Pokazuj krew"},
       "desc": {
-        "en": "Shows blood effects. Some players turn it off to reduce screen clutter when getting hit.",
-        "pl": "Pokazuje efekty krwi. Część graczy wyłącza je, by zmniejszyć bałagan na ekranie przy otrzymywaniu obrażeń."
+        "en": "Shows blood effects. Some players turn it off to reduce screen clutter when hitting or getting hit. A file-only switch in MW4 (not in the menu): guides call it a grey area because it hides information, no bans are known, and it is not verified that the current game applies it - check in a match.",
+        "pl": "Pokazuje efekty krwi. Część graczy wyłącza je, by zmniejszyć bałagan na ekranie przy trafieniach i otrzymywaniu obrażeń. W MW4 to przełącznik tylko w pliku (nie ma go w menu): poradniki nazywają go szarą strefą, bo ukrywa informacje, banów nie odnotowano, a nie jest potwierdzone, że obecna wersja gry go stosuje — sprawdź w meczu."
       },
-      "impact": {"visibility": 1}
+      "impact": {"visibility": 1},
+      "recommend": {"visibility": false}
     },
     "BloodLimit@0": {
       "subgroup": "gore",
@@ -33,8 +34,12 @@
     "ShowBrass@0": {
       "subgroup": "gore",
       "label": {"en": "Ejected shell casings", "pl": "Wyrzucane łuski"},
-      "desc": {"en": "Weapons eject brass shell casings. Cosmetic.", "pl": "Broń wyrzuca łuski. Efekt kosmetyczny."},
-      "impact": {"fps": 1}
+      "desc": {
+        "en": "Weapons eject brass shell casings. Cosmetic; turning it off removes casings flying through your view while firing. A file-only switch in MW4 and not verified to be applied by the current game - check in a match.",
+        "pl": "Broń wyrzuca łuski. Efekt kosmetyczny; wyłączenie usuwa łuski przelatujące przez kadr podczas strzelania. W MW4 to przełącznik tylko w pliku i nie jest potwierdzone, że obecna wersja gry go stosuje — sprawdź w meczu."
+      },
+      "impact": {"fps": 1, "visibility": 1},
+      "recommend": {"visibility": false}
     },
     "MarksEntsPlayerOnly@0": {
       "subgroup": "gore",
@@ -43,7 +48,8 @@
         "en": "Only your own bullets leave marks on entities (characters, vehicles). Reduces effect load in big fights.",
         "pl": "Tylko Twoje pociski zostawiają ślady na obiektach (postacie, pojazdy). Zmniejsza liczbę efektów w dużych walkach."
       },
-      "impact": {"fps": 1},
+      "impact": {"fps": 1, "visibility": 1},
+      "recommend": {"visibility": true},
       "flags": ["advanced"]
     },
     "CorpseLimit@0": {
@@ -54,7 +60,7 @@
         "pl": "Maksymalna liczba zwłok przeciwników AI pozostających w świecie (Zombies, kampania, tryby z AI). Mniej = mniejsze obciążenie CPU/GPU."
       },
       "impact": {"fps": 1},
-      "recommend": {"low_end": 8}
+      "recommend": {"visibility": 0, "low_end": 8}
     },
     "MapLocationSelectionCursorSpeedMouse@0": {
       "subgroup": "map_cursor",

@@ -443,7 +443,9 @@ def _templates_dialog(window: MainWindow):
 def test_templates_dialog_previews_builtin_preset(window: MainWindow) -> None:
     dialog = _templates_dialog(window)
     names = [t.name for t in dialog.templates]
-    assert names[:4] == ["Competitive", "Balanced", "Quality", "Low-end PC / laptop"]
+    assert names[:5] == [
+        "Competitive", "Max visibility", "Balanced", "Quality", "Low-end PC / laptop",
+    ]  # fmt: skip
     assert dialog.current_template.builtin_id == "competitive"
     plan = dialog.plan
     assert plan.changes and dialog.table.rowCount() == len(plan.changes)

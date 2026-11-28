@@ -286,6 +286,27 @@ pliku nie jest stosowany — do sprawdzenia w grze (PLAN.md). Dla `STLodSkip`,
 **Zastrzeżenie:** poradniki pochodzą głównie z 17–21.10.2026 (beta / wczesny dostęp), sprzed
 integracji Warzone (Sezon 1, 5.11). Źródła z tej aktualizacji są na końcu listy poniżej.
 
+## 10. Widoczność — preset „Maks. widoczność” (2026-11-28)
+
+Poradniki nastawione na widoczność są zgodne co do podstaw: wyłączyć wszystko, co rozmywa obraz
+(rozmycie ruchu, głębia ostrości, ziarno), obniżyć to, co zasłania (wolumetria, cząsteczki,
+pogoda, odbicia), zostawić wysokie tekstury (niskie rozmywają postacie na dystansie), upscaling
+najwyżej w trybie Quality, HDR wyłączony, gamma sRGB i jasność skalibrowana zamiast podbitej.
+To wszystko robi już preset Competitive. Preset `visibility` dziedziczy po nim i zmienia:
+
+| Ustawienie | Wartość | Uwagi |
+|---|---|---|
+| `ShowBlood@0` | `false` | tylko w pliku; „szara strefa”, działanie w MW4 niepotwierdzone |
+| `ShowBrass@0` | `false` | tylko w pliku; działanie w MW4 niepotwierdzone |
+| `ParticleQuality@0` | `very low` | mniej bałaganu przy wybuchach, dym nie staje się przezroczysty |
+| `DLSSSharpnessMP@0` | 0,8 | poradniki: 0,5–0,8; wyżej pojawiają się obwódki |
+| `MarksEntsPlayerOnly@0` | `true` | ślady tylko od własnych kul |
+| `CorpseLimit@0` | 0 | dotyczy zwłok AI |
+
+Świadomie bez zmian względem Competitive: `BulletImpacts` (wyłączenie zabiera informację, gdzie
+trafiają strzały), `ShadowQuality = Low` (cienie graczy zdradzają pozycję) i FOV. Poza plikami
+zostają opcje z menu: Film Grain 0, Camera Movement Minimal (25%), Inverted Flashbang.
+
 ---
 
 ## Źródła
@@ -310,3 +331,4 @@ integracji Warzone (Sezon 1, 5.11). Źródła z tej aktualizacji są na końcu l
 - [Dexerto — Best Modern Warfare 4 PC settings](https://www.dexerto.com/wikis/modern-warfare-4/best-pc-settings/)
 - [Hone — Modern Warfare 4 best PC settings](https://hone.gg/blog/modern-warfare-4-best-pc-settings)
 - [Call of Duty — Warzone Season 1 patch notes](https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes)
+- [Tier1Settings — MW4 best visibility settings](https://tier1settings.com/modern-warfare-4-best-visibility-settings/)

@@ -147,7 +147,13 @@ def test_cross_title_template(doc, kb) -> None:
 
 def test_builtin_templates(doc, kb) -> None:
     templates = builtin_templates(kb, doc, "pl")
-    assert [t.builtin_id for t in templates] == ["competitive", "balanced", "quality", "low_end"]
+    assert [t.builtin_id for t in templates] == [
+        "competitive", "visibility", "balanced", "quality", "low_end",
+    ]  # fmt: skip
+    visibility = templates[1]
+    assert visibility.name == "Maks. widoczność"
+    assert visibility.values["ShowBlood@0"] == "false"
+    assert visibility.values["ShaderQuality@0"] == "Medium"  # inherited from competitive
     competitive = templates[0]
     assert competitive.source is TemplateSource.BUILTIN
     assert competitive.name == "Competitive"

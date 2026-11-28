@@ -296,7 +296,7 @@
       },
       "options": {"very low": {"pl": "bardzo niska"}, "low": {"pl": "niska"}, "medium": {"pl": "średnia"}, "high": {"pl": "wysoka"}},
       "impact": {"fps": 2},
-      "recommend": {"competitive": "low", "balanced": "medium", "quality": "high", "low_end": "very low"}
+      "recommend": {"competitive": "low", "visibility": "very low", "balanced": "medium", "quality": "high", "low_end": "very low"}
     },
     "DeferredPhysics@0": {
       "subgroup": "effects",

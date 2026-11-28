@@ -27,8 +27,8 @@ pilnuje poprawności wartości i bezpiecznie je zapisuje — z kopią zapasową 
 - **Wszystkie ustawienia z opisami PL/EN** — 230+ opcji z pliku komputera (grafika, wyświetlanie,
   upscaling, audio, system) i z pliku konta (czułość myszy, FOV, miks dźwięku, HDR), pogrupowane
   w kategorie, z oznaczeniem wpływu na FPS / opóźnienie / widoczność / VRAM.
-- **Zalecenia** dla presetów Competitive, Zbalansowany, Jakość i Słaby PC — przy każdym ustawieniu,
-  z wyjaśnieniem „dlaczego”.
+- **Zalecenia** dla presetów Competitive, Maks. widoczność, Zbalansowany, Jakość i Słaby PC —
+  przy każdym ustawieniu, z wyjaśnieniem „dlaczego”.
 - **Optymalizator** wykrywa procesor (także rdzenie P/E), kartę i VRAM, odświeżanie monitora
   i proponuje dopasowane wartości (wątki renderera, limit FPS, VRAM, upscaler, Reflex).
 - **Szablony** — zapisz swoje ustawienia (całość albo wybrane kategorie), nałóż z podglądem zmian,
@@ -158,7 +158,8 @@ validates every value and saves safely — with backups and a change history.
 - **Every setting explained (EN/PL)** — 230+ options from the machine file (graphics, display,
   upscaling, audio, system) and the account file (mouse sensitivity, FOV, audio mix, HDR), grouped
   into categories and tagged with their impact on FPS / latency / visibility / VRAM.
-- **Recommendations** for Competitive, Balanced, Quality and Low-end presets, with a "why".
+- **Recommendations** for Competitive, Max visibility, Balanced, Quality and Low-end presets,
+  with a "why".
 - **Optimizer** detects your CPU (including P/E cores), GPU and VRAM, monitor refresh rate and
   suggests matching values (renderer threads, FPS cap, VRAM target, upscaler, Reflex).
 - **Templates** — save your settings (all or selected categories), apply with a preview, export/import

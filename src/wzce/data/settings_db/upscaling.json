@@ -63,19 +63,23 @@
       "vendor": "nvidia",
       "impact": {"fps": 3, "visibility": 2},
       "recommend": {"competitive": "Maximum Quality", "balanced": "Maximum Quality", "quality": "Maximum Quality", "low_end": "Maximum Performance"},
+      "tip": {
+        "en": "For the sharpest distant targets in MW4 try Native Resolution - but only if your card still holds your FPS limit.",
+        "pl": "Najostrzejsze odległe cele w MW4 daje Native Resolution — ale tylko jeśli karta nadal utrzymuje Twój limit FPS."
+      },
       "related": ["DLSSModeMP@0"]
     },
     "DLSSSharpnessMP@0": {
       "subgroup": "dlss",
       "label": {"en": "DLSS sharpness", "pl": "Ostrość DLSS"},
       "desc": {
-        "en": "Extra sharpening applied after DLSS. The Transformer model is already sharp; high values add halos and noise on edges. Around 30-50% is a good start.",
-        "pl": "Dodatkowe wyostrzanie po DLSS. Model Transformer jest już ostry; wysokie wartości dodają obwódki i szum na krawędziach. Około 30–50% to dobry początek."
+        "en": "Extra sharpening applied after DLSS. The Transformer model is already sharp; high values add halos and noise on edges. Around 30-50% is a good start; visibility-focused MW4 guides go up to 70-80% to make distant players crisper - back off if you see halos.",
+        "pl": "Dodatkowe wyostrzanie po DLSS. Model Transformer jest już ostry; wysokie wartości dodają obwódki i szum na krawędziach. Około 30–50% to dobry początek; poradniki do MW4 nastawione na widoczność idą do 70–80%, żeby odległe postacie były wyraźniejsze — zmniejsz, jeśli widzisz obwódki."
       },
       "widget": "percent",
       "vendor": "nvidia",
       "impact": {"visibility": 1},
-      "recommend": {"competitive": 0.5, "balanced": 0.4, "quality": 0.2, "low_end": 0.5}
+      "recommend": {"competitive": 0.5, "visibility": 0.8, "balanced": 0.4, "quality": 0.2, "low_end": 0.5}
     },
     "DLSSModelUI@0": {
       "subgroup": "dlss",

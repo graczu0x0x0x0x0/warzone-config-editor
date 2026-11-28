@@ -6,6 +6,15 @@ miejscu: `src/wzce/__init__.py`.
 
 ## [Nieopublikowane]
 
+### Dodano
+
+- **Preset „Maks. widoczność”** — piąty wbudowany preset (zalecenia przy ustawieniach, Szablony,
+  Optymalizuj). To Competitive plus: krew i łuski wyłączone, cząsteczki `very low`, ostrość DLSS
+  80%, ślady na obiektach tylko od własnych kul, zwłoki AI 0. Krew i łuski to w MW4 przełączniki
+  dostępne tylko w pliku — opisy ostrzegają, że ukrywają informacje („szara strefa”) i że nie
+  jest potwierdzone, czy obecna wersja gry je stosuje.
+- Wskazówka przy *Trybie jakości DLSS*: `Native Resolution` daje najostrzejsze odległe cele.
+
 ## [1.4.2] — 2026-11-28
 
 ### Zmieniono

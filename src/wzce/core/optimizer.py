@@ -32,6 +32,7 @@ class Goal(StrEnum):
     """Same ids as the knowledge-base presets."""
 
     COMPETITIVE = "competitive"
+    VISIBILITY = "visibility"
     BALANCED = "balanced"
     QUALITY = "quality"
     LOW_END = "low_end"

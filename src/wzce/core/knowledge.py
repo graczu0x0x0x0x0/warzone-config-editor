@@ -6,7 +6,8 @@ terse English comment. The knowledge base adds what the UI needs on top:
 * editor category (group/subgroup) - the game's own 7 sections are too coarse
 * label and full description in English and Polish
 * estimated impact on FPS / input latency / enemy visibility / VRAM (0..3)
-* recommended value per preset (competitive, balanced, quality, low_end)
+* recommended value per preset (competitive, visibility, balanced, quality, low_end);
+  a preset with a ``base`` inherits that preset's values and only lists differences
 * flags (advanced, hardware_specific...), GPU vendor, widget hints, units
 
 Data lives in ``wzce/data/settings_db/``: ``_meta.json`` (groups, presets) plus
@@ -104,6 +105,8 @@ class Preset:
     id: str
     label: LocalizedText
     desc: LocalizedText
+    # Preset whose recommendations this one inherits; entries only list the differences.
+    base: str | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -175,6 +178,7 @@ class KnowledgeBase:
         self.entries = entries
         self.section_fallback = section_fallback
         self._groups_by_id = {g.id: g for g in groups}
+        self._preset_bases = {p.id: p.base for p in presets if p.base}
 
     # ---------------------------------------------------------------- loading
     @classmethod
@@ -190,9 +194,18 @@ class KnowledgeBase:
 
         meta = _load_json(META_FILE, files[META_FILE])
         presets = [
-            Preset(p["id"], _text(p, "label", META_FILE), _text(p, "desc", META_FILE))
+            Preset(
+                p["id"], _text(p, "label", META_FILE), _text(p, "desc", META_FILE), p.get("base")
+            )
             for p in meta["presets"]
         ]
+        standalone = {p.id for p in presets if p.base is None}
+        for preset in presets:
+            # One level only: a base must be a plain preset, which also rules out cycles.
+            if preset.base is not None and preset.base not in standalone:
+                raise KnowledgeError(
+                    f"{META_FILE}: preset {preset.id} has unknown or derived base {preset.base!r}"
+                )
         groups = [
             Group(
                 id=g["id"],
@@ -258,6 +271,15 @@ class KnowledgeBase:
         recommend = raw.get("recommend", {})
         if set(recommend) - preset_ids:
             raise KnowledgeError(f"{where}: unknown presets {sorted(set(recommend) - preset_ids)}")
+        # Derived presets inherit the base value here, so every consumer of
+        # ``entry.recommend`` (cards, templates, optimizer) sees a complete preset.
+        inherited = {
+            preset_id: recommend[base]
+            for preset_id, base in self._preset_bases.items()
+            if preset_id not in recommend and base in recommend
+        }
+        if inherited:
+            recommend = {**recommend, **inherited}
 
         flags = frozenset(raw.get("flags", []))
         checks = [

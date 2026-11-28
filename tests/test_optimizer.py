@@ -167,6 +167,11 @@ def test_recommend_amd_card(cod25_doc, kb) -> None:
     assert plan.skipped["NvidiaReflex@0"] is SkipReason.VENDOR
 
 
+def test_goals_match_knowledge_presets(kb) -> None:
+    # The UI turns a preset id into a Goal; a preset without a Goal would crash there.
+    assert [g.value for g in Goal] == [p.id for p in kb.presets]
+
+
 @pytest.mark.parametrize("goal", list(Goal))
 def test_every_goal_plans_cleanly(cod25_doc, kb, goal) -> None:
     result = recommend(kb, cod25_doc, DESKTOP, goal, Bottleneck.GPU)

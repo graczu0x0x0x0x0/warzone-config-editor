@@ -14,6 +14,15 @@
       }
     },
     {
+      "id": "visibility",
+      "base": "competitive",
+      "label": {"en": "Max visibility", "pl": "Maks. widoczność"},
+      "desc": {
+        "en": "Competitive plus everything that clears the view: no blood or shell casings, minimal particles, stronger sharpening. Some of these file-only switches hide information and may be ignored by the game.",
+        "pl": "Competitive plus wszystko, co oczyszcza obraz: bez krwi i łusek, minimum cząsteczek, mocniejsze wyostrzanie. Część tych przełączników jest tylko w pliku, ukrywa informacje i gra może je zignorować."
+      }
+    },
+    {
       "id": "balanced",
       "label": {"en": "Balanced", "pl": "Zbalansowany"},
       "desc": {

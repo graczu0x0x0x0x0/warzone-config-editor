@@ -56,7 +56,25 @@ def test_groups_and_presets(kb: KnowledgeBase) -> None:
         "display", "performance", "upscaling", "quality", "aim", "gameplay",
         "audio", "interface", "controls", "power", "system",
     ]  # fmt: skip
-    assert [p.id for p in kb.presets] == ["competitive", "balanced", "quality", "low_end"]
+    assert [p.id for p in kb.presets] == [
+        "competitive", "visibility", "balanced", "quality", "low_end",
+    ]  # fmt: skip
+
+
+def test_derived_preset_inherits_base_values(kb: KnowledgeBase) -> None:
+    assert kb.preset("visibility").base == "competitive"
+    base, derived = kb.preset_values("competitive"), kb.preset_values("visibility")
+    assert set(base) <= set(derived)  # nothing from the base is lost
+    overrides = {sid: v for sid, v in derived.items() if base.get(sid, object()) != v}
+    assert overrides == {
+        "ShowBlood@0": False,
+        "ShowBrass@0": False,
+        "MarksEntsPlayerOnly@0": True,
+        "CorpseLimit@0": 0,
+        "ParticleQuality@0": "very low",
+        "DLSSSharpnessMP@0": 0.8,
+    }
+    assert kb.recommendation("ShaderQuality@0", "visibility") == "Medium"  # inherited
 
 
 @pytest.mark.parametrize("title", TITLE_DOCS)
@@ -251,6 +269,17 @@ def test_copy_loads(db_copy: Path) -> None:
 def test_loader_rejects_bad_entries(db_copy: Path, changes: dict) -> None:
     _mutate(db_copy, "display.json", "HDR@0", **changes)
     with pytest.raises(KnowledgeError):
+        KnowledgeBase.load(db_copy)
+
+
+@pytest.mark.parametrize("base", ["nope", "visibility"], ids=["unknown", "derived"])
+def test_loader_rejects_bad_preset_base(db_copy: Path, base: str) -> None:
+    path = db_copy / "_meta.json"
+    meta = json.loads(path.read_text(encoding="utf-8"))
+    # "balanced" based on a missing preset, or on one that is itself derived (chains/cycles).
+    next(p for p in meta["presets"] if p["id"] == "balanced")["base"] = base
+    path.write_text(json.dumps(meta), encoding="utf-8")
+    with pytest.raises(KnowledgeError, match="base"):
         KnowledgeBase.load(db_copy)
 
 

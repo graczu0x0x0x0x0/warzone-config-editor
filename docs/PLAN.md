@@ -220,6 +220,10 @@ Research, stan PC autora i propozycja: [`RAPORT_WINDOWS.md`](RAPORT_WINDOWS.md).
 - [ ] Czy gra akceptuje DLAA w `DLSSModeMP@0` w cod26 (plik dopuszcza tylko DLSS) — test w grze
 - [x] Ponowny research MW4 / Warzone (2026-11-28): pliki `cod26` bez nowych ustawień od 8.11;
       poprawione opisy i zalecenia w bazie wiedzy (RAPORT.md §9)
+- [x] Preset „Maks. widoczność” (`visibility`, dziedziczy po `competitive` przez pole `base`
+      w `_meta.json`): krew/łuski wyłączone, cząsteczki `very low`, ostrość DLSS 0,8 (RAPORT.md §10)
+- [ ] Czy MW4 stosuje `ShowBlood@0 = false` i `ShowBrass@0 = false` (przełączniki tylko w pliku)
+      — test w grze; wynik do `FILE_FORMAT.md`
 - [ ] Czy MW4 stosuje `AMDFidelityFX@0 = CAS` z pliku (w menu opcji już nie ma) — test w grze;
       od wyniku zależy opis i zalecenie siły CAS
 

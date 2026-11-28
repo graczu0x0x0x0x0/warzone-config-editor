@@ -44,6 +44,11 @@ separate files. An id must be unique across all files.
   game's **exact** enum spelling (`"Very_Low"`, `"aniso 16x"`, `"0_Off"`). Tests reject
   non-canonical spellings.
 - A preset that should not touch a setting simply omits it (audio volumes, devices, window).
+- A preset may declare `"base": "<preset id>"` in `_meta.json` (one level, the base must be a
+  plain preset). It then inherits every `recommend` value of the base and entries list only the
+  differences - `visibility` is `competitive` plus a handful of overrides. The loader fills the
+  inherited values in, so `entry.recommend` is always complete. A new preset id also needs a
+  member in `optimizer.Goal` (a test enforces it).
 - Hardware-dependent values use `rule`; a static `recommend` value may still be given as a
   fallback when detection is unavailable.
 - Constraints differ between titles (cod26 removed `DLAA` from `DLSSModeMP@0`). Such cases
