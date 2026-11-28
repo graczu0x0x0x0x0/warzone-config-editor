@@ -6,6 +6,8 @@ miejscu: `src/wzce/__init__.py`.
 
 ## [Nieopublikowane]
 
+## [1.4.2] — 2026-11-28
+
 ### Zmieniono
 
 - **Opisy i zalecenia po ponownym researchu MW4 / Warzone** (stan plików gry z 2026-11-26 —
